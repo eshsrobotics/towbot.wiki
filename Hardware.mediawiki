@@ -1,3 +1,8 @@
+==Guiding principles==
+# Cheap is better than expensive.
+# Safe is better than dangerous.
+# FRC legality is not a concern; a Towbot is not a competition bot.
+
 ==Major parts==
 ''This is an incomplete list; feed free to add to it.''
 
