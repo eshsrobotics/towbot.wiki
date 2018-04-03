@@ -1,0 +1,12 @@
+==Major parts==
+''This is an incomplete list; feed free to add to it.''
+
+# '''Raspberry Pi''': A versatile system-on-a-chip that serves as the brains of the Towbot.
+#* Runs the main program that deals with vision processing.
+#* Sends the ''intent'' of the robot (higher-level commands like "turn left" or "drive forward") to the Arduino.
+# '''Arduino''': A microcontroller used to handle sending real-time PWM output to the servos that drive the Towbot.
+# ''Servos (How many?  What type?)'': Translate PWM inputs into voltages for the drive motors.
+# ''Motors (How many?  What type?)'': These are responsible for moving the robot.
+# '''12V battery''': The robot's power supply.
+# ''USB camera (what type?)'' The robot's "eyes."  Connected directly to the Raspberry Pi.
+# '''Voltage regulation module''' (VRM): Steps down voltage from the battery to 5V DC @ 1A or 12V DC @ 1A as needed in order to power digital components of the robot.
