@@ -1,0 +1,17 @@
+==Unscheduled tasks==
+''Throw any task in here which pertains to the project.  Once they have a person assigned to them and a deadline, move them into the Scheduled Tasks section.''
+
+# Take an inventory of potential Towbot parts in the lab.
+#* Some things to look for:
+#*# Arduinos
+#*# Raspberry Pis
+#*# USB cameras
+#*# Micro-USB cables
+#*# 12V
+#*# Wheels (need counts for all types of wheels we have)
+
+==Scheduled tasks==
+''Tasks here should be short, meaningful, have a due date, and have a list of one or more people who will be working on them.  As tasks are completed, please move them into the Completed Tasks section.''
+
+==Completed tasks==
+# Create wiki page ''(uakotaobi, 2018-04-03)''
