@@ -13,5 +13,11 @@
 # ''Motor Controllers (How many?  What type?)'': Translate PWM inputs into voltages for the drive motors.
 # ''Motors (How many?  What type?)'': These are responsible for moving the robot.
 # '''12V battery''': The robot's power supply.
+#* To step down the voltage to the levels required by the Pi, the Arduino, and various other electronic components, we need something akin to the FRC ''Voltage Regulation Module'' (VRM).  Our components will typically require 5V DC @ 1A or 12V DC @ 1A, but other combinations may also be needed.
+#** ''VRM candidates:''
+#**# [https://www.amazon.com/gp/product/B01GJ0SC2C/ref=ox_sc_sfl_title_49?ie=UTF8&psc=1&smid=A3GXTQQIYFAW4P eBoot 6 Pack LM2596 DC to DC Buck Converter 3.0-40V to 1.5-35V Power Supply Step Down Modules] ($12.00)
+#**#* Converts input voltages from 3-40 V DC into output voltages of 1.5-35 V DC @ up to 3A.
+#**#* Configuration only has to be done once; keep a voltmeter handy.
+#**#* Comes with six units, and it's unlikely that a Towbot will need a full dozen.
 # ''USB camera (what type?)'' The robot's "eyes."  Connected directly to the Raspberry Pi.
-# '''Voltage regulation module''' (VRM): Steps down voltage from the battery to 5V DC @ 1A or 12V DC @ 1A as needed in order to power digital components of the robot.
+# '''Voltage regulation module''' (VRM): Steps down voltage from the battery to  as needed in order to power digital components of the robot.
