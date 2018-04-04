@@ -1,6 +1,11 @@
 ==Unscheduled tasks==
 ''Throw any task in here which pertains to the project.  Once they have a person assigned to them and a deadline, move them into the Scheduled Tasks section.''
 
+# We need to come up with a set of high-level requirements.
+#* What will we consider to be a success scenario when we're done?
+#* What do we consider to be our minimum viable product?
+#** Which goals, if any, are low-priority stretch goals?
+#* How big are Towbots expected to be, and how much are they expected to tow?
 # Take an inventory of potential Towbot parts in the lab.
 #* Some things to look for:
 #*# Arduinos
