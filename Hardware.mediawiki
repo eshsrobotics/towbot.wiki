@@ -11,6 +11,10 @@
 #* Sends the ''intent'' of the robot (higher-level commands like "turn left" or "drive forward") to the Arduino.
 # '''Arduino''': A microcontroller used to handle sending real-time PWM output to the servos that drive the Towbot.
 # ''Motor Controllers (How many?  What type?)'': Translate PWM inputs into voltages for the drive motors.
+#* ''Motor controller candidates:''
+#*# Sparks are okay, but we plan to use them in the 2018-2019 season and they cost $40.00 apiece, so we can't really spare them.
+#*# [https://www.amazon.com/gp/product/B014KMHSW6 Qunqi L298N Motor Drive Controller Board Module Dual H Bridge DC Stepper For Arduino ] ($7.00)
+#*#* Unable to power a full CIM motor, but can drive up to 2 12V DC motors 
 # ''Motors (How many?  What type?)'': These are responsible for moving the robot.
 # '''12V battery''': The robot's power supply.
 #* To step down the voltage to the levels required by the Pi, the Arduino, and various other electronic components, we need something akin to the FRC ''Voltage Regulation Module'' (VRM).  Our components will typically require 5V DC @ 1A or 12V DC @ 1A, but other combinations may also be needed.
@@ -20,4 +24,3 @@
 #**#* Configuration only has to be done once; keep a voltmeter handy.
 #**#* Comes with six units, and it's unlikely that a Towbot will need a full dozen.
 # ''USB camera (what type?)'' The robot's "eyes."  Connected directly to the Raspberry Pi.
-# '''Voltage regulation module''' (VRM): Steps down voltage from the battery to  as needed in order to power digital components of the robot.
