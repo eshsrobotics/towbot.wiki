@@ -12,7 +12,7 @@
 #*# Raspberry Pis
 #*# USB cameras
 #*# Micro-USB cables
-#*# 12V
+#*# 12V batteries and compatible barrel connectors
 #*# Wheels (need counts for all types of wheels we have)
 
 ==Scheduled tasks==
